@@ -1,0 +1,21 @@
+Customer ID,Customer Name,Product,Amount,Quantity
+1,Alice,Laptop,80000,1
+2,Bob,Mobile,25000,2
+3,Charlie,Tablet,30000,1
+4,David,Headphones,5000,3
+5,Eve,Mouse,1500,2
+6,Frank,Laptop,85000,1
+7,Grace,Mobile,22000,1
+8,Helen,Keyboard,NaN,1
+9,Ian,Tablet,28000,2
+10,Jack,Monitor,40000,1
+11,Kate,Mobile,26000,1
+12,Liam,Laptop,90000,1
+13,Mia,Headphones,4500,2
+14,Noah,Mouse,,1
+15,Olivia,Smartwatch,15000,1
+16,Paul,Tablet,31000,2
+17,Quinn,Laptop,95000,1
+18,Rachel,Printer,18000,1
+19,Steve,Mobile,24000,2
+20,Tina,Headphones,5200,1

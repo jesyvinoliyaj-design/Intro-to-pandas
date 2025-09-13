@@ -1,0 +1,6 @@
+Customer ID,Customer Name,Product,Amount,Quantity,Discount
+1,Alice,Laptop,84000.0,1,8400.0
+2,Bob,Mobile,26250.0,2,2625.0
+3,Charlie,Tablet,31500.0,1,3150.0
+4,David,Headphones,5250.0,3,0.0
+5,Eve,Mouse,1575.0,2,0.0
